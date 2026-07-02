@@ -1,0 +1,24 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+.env
+
+# Файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Базы данных и настройки IDE
+*.db
+*.sqlite3
+.vscode/
+.idea/
+.DS_Store
+
+# Логи и временные файлы
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+.docker-temp/
